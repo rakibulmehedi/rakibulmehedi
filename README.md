@@ -26,7 +26,7 @@ Source code stays private. I can walk through the design decisions on a call.
 
 | Project | What it shows | Stack |
 |:---|:---|:---|
-| [**Helm**](https://github.com/rakibulmehedi/Helm) | Finance app for freelancers with irregular USD income. Expected, pending and received income are tracked separately, and one safe-to-spend figure shows its full breakdown. Offline-first, PIN and biometric unlock, hash-chained audit log, English and Bengali. Release v0.9.0. | `Flutter` `Riverpod` `Hive` `GoRouter` |
+| [**Helm**](https://github.com/rakibulmehedi/Helm) | Finance app for freelancers with irregular USD income. Expected, pending and received income are tracked separately, and one safe-to-spend figure shows its full breakdown. Offline-first, PIN and biometric unlock, hash-chained audit log, English and Bengali. Release v0.9.0. Paused since December 2026; kept as a portfolio project. | `Flutter` `Riverpod` `Hive` `GoRouter` |
 | [**ou_estimator**](https://github.com/rakibulmehedi/ou_estimator) | My independent project: Ornstein–Uhlenbeck parameter estimation in a Flutter app, running on the device. Implements a closed-form OLS fit and an exact-likelihood MLE minimised with a Nelder–Mead optimiser written in Dart. Reports θ, μ, σ, half-life and fit diagnostics, and rejects series that are not mean-reverting. | `Dart` `Flutter` `Isar` |
 
 ---
