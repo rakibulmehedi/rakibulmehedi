@@ -16,9 +16,9 @@
 
 **Publishing operations system** — AI-assisted content workflows combining generation, validation, explicit publishing authority, halt controls and delivery reconciliation. Python · FastAPI · Next.js · PostgreSQL.
 
-**Quantitative trading research** — a sequential risk governor with kill-switch and stale-data rejection paths, and design work on a hybrid C++20/Python trading architecture with Kalman-filter and Ornstein–Uhlenbeck state estimation. Research infrastructure; no trading-performance claims.
+**Carve Core, my trading engine.** It's built on one rule: no order leaves on a guess. Every order has to clear eight risk gates, in the same sequence every time. Every 5 seconds the engine checks itself against the broker's own list of open positions. If it halts, it stays halted until a person lifts it. This version has never touched live money. Python.
 
-Source code stays private. I can walk through the design decisions on a call.
+Source code stays private. Ask me about any design decision and I'll answer in writing.
 
 ---
 
